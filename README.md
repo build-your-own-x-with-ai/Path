@@ -6,6 +6,8 @@
 
 ![Path App Screenshot](docs/app-screenshot.png)
 
+![path](docs/path.png)
+
 ## Features
 
 - 后台持续记录定位轨迹
