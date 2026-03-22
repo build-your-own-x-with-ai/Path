@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		0860BA112F70284700FEDA31 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0860B9EF2F70284600FEDA31 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0860B9F62F70284600FEDA31;
+			remoteInfo = Path;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		0860B9F72F70284600FEDA31 /* Path.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Path.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0860BA0B2F70284700FEDA31 /* PathUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PathUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +27,22 @@
 			path = Path;
 			sourceTree = "<group>";
 		};
+		0860BA0C2F70284700FEDA31 /* PathUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PathUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		0860B9F42F70284600FEDA31 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0860BA0D2F70284700FEDA31 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				0860B9F92F70284600FEDA31 /* Path */,
+				0860BA0C2F70284700FEDA31 /* PathUITests */,
 				0860B9F82F70284600FEDA31 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				0860B9F72F70284600FEDA31 /* Path.app */,
+				0860BA0B2F70284700FEDA31 /* PathUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +95,29 @@
 			productReference = 0860B9F72F70284600FEDA31 /* Path.app */;
 			productType = "com.apple.product-type.application";
 		};
+		0860BA102F70284700FEDA31 /* PathUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0860BA152F70284700FEDA31 /* Build configuration list for PBXNativeTarget "PathUITests" */;
+			buildPhases = (
+				0860BA0E2F70284700FEDA31 /* Sources */,
+				0860BA0D2F70284700FEDA31 /* Frameworks */,
+				0860BA0F2F70284700FEDA31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0860BA122F70284700FEDA31 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0860BA0C2F70284700FEDA31 /* PathUITests */,
+			);
+			name = PathUITests;
+			packageProductDependencies = (
+			);
+			productName = PathUITests;
+			productReference = 0860BA0B2F70284700FEDA31 /* PathUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +130,10 @@
 				TargetAttributes = {
 					0860B9F62F70284600FEDA31 = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					0860BA102F70284700FEDA31 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 0860B9F62F70284600FEDA31;
 					};
 				};
 			};
@@ -100,12 +152,20 @@
 			projectRoot = "";
 			targets = (
 				0860B9F62F70284600FEDA31 /* Path */,
+				0860BA102F70284700FEDA31 /* PathUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		0860B9F52F70284600FEDA31 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0860BA0F2F70284700FEDA31 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +182,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		0860BA0E2F70284700FEDA31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0860BA122F70284700FEDA31 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0860B9F62F70284600FEDA31 /* Path */;
+			targetProxy = 0860BA112F70284700FEDA31 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		0860BA002F70284700FEDA31 /* Debug */ = {
@@ -256,8 +331,12 @@
 				DEVELOPMENT_TEAM = FYLV37LFT2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "需要持续记录你的定位轨迹，用于查看每天的运行路线。";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "需要持续记录你的定位轨迹，用于查看每天的运行路线。";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "需要获取当前位置以绘制运行轨迹。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = location;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -288,8 +367,12 @@
 				DEVELOPMENT_TEAM = FYLV37LFT2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "需要持续记录你的定位轨迹，用于查看每天的运行路线。";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "需要持续记录你的定位轨迹，用于查看每天的运行路线。";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "需要获取当前位置以绘制运行轨迹。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = location;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -310,6 +393,43 @@
 			};
 			name = Release;
 		};
+		0860BA132F70284700FEDA31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FYLV37LFT2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iosdevlog.PathUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Path;
+			};
+			name = Debug;
+		};
+		0860BA142F70284700FEDA31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FYLV37LFT2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iosdevlog.PathUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Path;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +447,15 @@
 			buildConfigurations = (
 				0860BA032F70284700FEDA31 /* Debug */,
 				0860BA042F70284700FEDA31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0860BA152F70284700FEDA31 /* Build configuration list for PBXNativeTarget "PathUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0860BA132F70284700FEDA31 /* Debug */,
+				0860BA142F70284700FEDA31 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
